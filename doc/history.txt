@@ -44,3 +44,175 @@
    53  mkdir doc
    54  cd doc/
    55  history > history.txt
+
+
+
+1  clear
+    2  pwd
+    3  mkdir bino
+    4  cd bino
+    5  mkdir 00_git_idgeo
+    6  touch readme.md
+    7  ls
+    8  nano readme.md
+    9  history
+   10  nano readme.md
+   11  git init
+   12  ls
+   13  mv readme.md ./00_git_idgeo/readme.md
+   14  ls
+   15  ls _la
+   16  ls -la
+   17  rm .git/
+   18  rm -rf .git/
+   19  ls -la
+   20  cd 00_git_idgeo/
+   21  git init
+   22  ls -la
+   23  tree
+   24  sudo apt install tree
+   25  tree
+   26  git status
+   27  git add .
+   28  git status
+   29  git commit -m "[docs] ajout du readme.md"
+   30  git config --global user.name bino_cpu
+   31  git config --global user.email aristidrigous@gmail.com
+   32  git commit -m "[docs] ajout du readme.md"
+   33  wget https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.Gs4Qh8MqXStBZXSfWXhkIQHaHa%3Fpid%3DApi&f=1&ipt=bb6a7078e72039a39ed5dc8b1cf50a6600f82d3d52c269beabb90f2bd8d0c2af&ipo=images
+   34  ls
+   35  wget https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.Gs4Qh8MqXStBZXSfWXhkIQHaHa%3Fpid%3DApi&f=1&ipt=bb6a7078e72039a39ed5dc8b1cf50a6600f82d3d52c269beabb90f2bd8d0c2af&ipo=images
+   36  ls
+   37  mv git_logo.png ./img/git_logo.png
+   38  mkdir img
+   39  mv git_logo.png ./img/git_logo.png
+   40  tree
+   41  sudo apt install chafa
+   42  chafa img/git_logo.png
+   43  git add .
+   44  git status
+   45  git commit -m "[feat] ajout du logo de git"
+   46  git log --all --graph
+   47  git log
+   48  git branch simpson
+   49  git checkout simpson
+   50  git branch
+   51  git branch -m master main
+   52  git branch
+   53  mkdir doc
+   54  cd doc/
+   55  history > history.txt
+   56  ls
+   57  cat history.txt
+   58  nano history.txt
+   59  cat history.txt
+   60  nano history.txt
+   61  git status
+   62  git add .
+   63  git status
+   64  git commit -m "[feat] ajout d'une branch simpson et renommage du master en main"
+   65  git status
+   66  git log --name-only
+   67  git log --name-only | sort -u
+   68  git checkout main
+   69  git status
+   70  cd ..
+   71  nano readme.md
+   72  git add .
+   73  git status
+   74  git commit -m "[docs] actualisation du readme"
+   75  git status
+   76  nano readme.md
+   77  git checkout simpson
+   78  git merge 'simpson' -m"[feat] merge des branch"
+   79  git branch
+   80  git log
+   81  git checkout main
+   82  git branch
+   83  git merge 'simpson' -m"[feat] merge des branch"
+   84  git branch
+   85  git log
+   86  git log --online
+   87  git log --oneline
+   88  tree
+   89  git checkout simpson
+   90  tree
+   91  git log --name-only
+   92  git checkout main
+   93  git log --name-only
+   94  tree
+   95  cat readme.md
+   96  nano readme.md
+   97  tree
+   98  cat readme.md
+   99  nano readme.md
+  100  git status*
+  101  git status
+  102  git commit -m "[docs] Référencement du logo git dans le readme"
+  103  git status
+  104  git commit -am "[docs] Référencement du logo git dans le readme"
+  105  git status
+  106  cd ..
+  107  mv 00_git_idgeo/ 00_git_local_idgeo/
+  108  ls
+  109  mv 00_git_local_idgeo/ 00_git_local/
+  110  ls
+  111  git remote add origin https://github.com/bino-cpu/00_git_local_idgeo.git
+  112  cd 00_git_local/
+  113  git remote add origin https://github.com/bino-cpu/00_git_local_idgeo.git
+  114  git branch -m main
+  115  git branch
+  116  git push -u origin main
+  117  cd ..
+  118  eval "$(ssh-agent -s)"
+  119  cd bino/
+  120  eval "$(ssh-agent -s)"
+  121  ssh-keygen -t ed25519 -C "aristidrigous@gmail.com"
+  122  cd 00_git_local/
+  123  ssh-keygen -t ed25519 -C "aristidrigous@gmail.com"
+  124  cat ~/.ssh/id_ed25519.pub
+  125  git remote add origin https://github.com/bino-cpu/00_git_local_idgeo.git
+  126  git push -u origin main
+  127  git remote add origin git@github.com:bino-cpu/00_git_local_idgeo.git
+  128  git push -u origin main
+  129  git remote rm origin
+  130  git remote add origin git@github.com:bino-cpu/00_git_local_idgeo.git
+  131  git push -u origin main
+  132  git remote -v
+  133  ls
+  134  nano readme.md
+  135  git push -u origin main
+  136  git status
+  137  git commit -am "[docs] documentation de la gestion des clé"
+  138  git push -u origin main
+  139  history
+  140  cd ..
+  141  git clone https://github.com/parf96/projet_revolutionnaire.git
+  142  git remote rm origin
+  143  git remote -v
+  144  ls
+  145  git clone https://github.com/paradji96-create/projet_revolutionnaire
+  146  tree
+  147  ls
+  148  CD P
+  149  cd projet_revolutionnaire/
+  150  ls
+  151* tr
+  152*
+  153  git remote -v
+  154  echo "## Metadonnées de la doc du projet révolutionnaire" >metadonnee.md
+  155  ls
+  156  git status
+  157  git add .
+  158  git status
+  159  git commit -m "Ajout des metadonnées."
+  160  git push origin main
+  161  git push
+  162  git remote -v
+  163  git remote rm
+  164  git remote rm origin
+  165  git remote add origin git@github.com:paradji96-create/projet_revolutionnaire.git
+  166  git remote -v
+  167  git push
+  168  git push --set-upstream origin main
+  169  history
