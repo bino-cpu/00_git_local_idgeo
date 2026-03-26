@@ -1,6 +1,7 @@
 # Découverte de GIT 
 
 Prise en main de GIT.
+![logo de git](./img/git_logo.png)
 
 ## Démonstration 
 
