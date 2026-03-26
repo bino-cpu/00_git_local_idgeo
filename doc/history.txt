@@ -1,0 +1,46 @@
+    1  clear
+    2  pwd
+    3  mkdir bino
+    4  cd bino
+    5  mkdir 00_git_idgeo
+    6  touch readme.md
+    7  ls
+   10  nano readme.md 
+    - Pour éditer directement un fichier
+   13  mv readme.md ./00_git_idgeo/readme.md
+   16  ls -la
+   17  rm .git/
+   18  rm -rf .git/
+   - forcer la suppression du dossier
+   19  ls -la
+   20  cd 00_git_idgeo/
+   21  git init
+   23  tree
+   24  sudo apt install tree
+   25  tree
+   26  git status
+   27  git add .
+   29  git commit -m "[docs] ajout du readme.md" 
+   30  git config --global user.name bino_cpu
+   31  git config --global user.email axxxxxxxxxxxx@gmail.com
+   32  git commit -m "[docs] ajout du readme.md" 
+   38  mkdir img
+   39  mv git_logo.png ./img/git_logo.png 
+   40  tree
+   41  sudo apt install chafa
+   - permet de lire directement une image
+   42  chafa img/git_logo.png 
+   43  git add .
+   44  git status
+   45  git commit -m "[feat] ajout du logo de git" 
+   46  git log --all --graph
+   47  git log
+   48  git branch simpson
+   49  git checkout simpson 
+   50  git branch
+   51  git branch -m master main
+   - The branch name was changed from "master" to "main" primarily to use more inclusive, less racially charged language while also improving clarity and aligning with modern tooling defaults.
+   52  git branch
+   53  mkdir doc
+   54  cd doc/
+   55  history > history.txt
