@@ -23,3 +23,20 @@ Ubuntu
     	- Edition du readme.me
     9  history
 ``` 
+
+**To list files touched by a commit:**
+
+```
+- Latest commit:
+  git show --name-only --pretty="" HEAD
+
+- Specific commit:
+  git show --name-only --pretty="" <commit-hash>
+
+- For all commits (files each commit changed):
+  git log --name-only --pretty=format:"%H %an %ad %s"
+
+- Unique files changed across history:
+  git log --pretty=format: --name-only | sort -u
+````
+Replace <commit-hash> as needed.
